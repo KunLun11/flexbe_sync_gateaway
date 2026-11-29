@@ -6,6 +6,18 @@ x-logging: &logging
     max-size: "10m"
     max-file: "3"
 
+x-python-base: &python-base
+  restart: unless-stopped
+  env_file: .env
+  logging: *logging
+  depends_on:
+    postgres:
+      condition: service_healthy
+    kafka:
+      condition: service_healthy
+    kafka-init:
+      condition: service_completed_successfully
+
 services:
   postgres:
     image: postgres:16-alpine
@@ -73,6 +85,85 @@ services:
     logging: *logging
     restart: unless-stopped
 
+  # One-shot: creates the 6 topics with deterministic partitions/retention.
+  # Exits successfully, so application services can wait for it.
+  kafka-init:
+    image: apache/kafka:3.7.0
+    command: ["bash", "/opt/kafka/create_topics.sh"]
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPICS_BIN: /opt/kafka/bin/kafka-topics.sh
+    volumes:
+      - ./infra/kafka/create_topics.sh:/opt/kafka/create_topics.sh:ro
+    depends_on:
+      kafka:
+        condition: service_healthy
+    restart: "no"
+    mem_limit: 192m
+    cpus: 0.1
+    logging: *logging
+
+  admin:
+    <<: *python-base
+    build:
+      context: .
+      dockerfile: services/admin/Dockerfile
+    environment:
+      SERVICE: admin
+      MEDIA_ROOT: /data/uploads
+    ports:
+      - "${ADMIN_PORT:-8080}:8000"
+    volumes:
+      - uploads:/data/uploads
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    mem_limit: 350m
+    cpus: 0.25
+
+  parser:
+    <<: *python-base
+    build:
+      context: .
+      dockerfile: services/parser/Dockerfile
+    environment:
+      SERVICE: parser
+      UPLOADS_ROOT: /data/uploads
+    volumes:
+      - uploads:/data/uploads
+    mem_limit: 200m
+    cpus: 0.2
+
+  orchestrator:
+    <<: *python-base
+    build:
+      context: .
+      dockerfile: services/orchestrator/Dockerfile
+    environment:
+      SERVICE: orchestrator
+    mem_limit: 150m
+    cpus: 0.15
+
+  audit:
+    <<: *python-base
+    build:
+      context: .
+      dockerfile: services/audit/Dockerfile
+    environment:
+      SERVICE: audit
+    mem_limit: 150m
+    cpus: 0.15
+
 volumes:
   pg_data: {}
   kafka_data: {}
+  uploads: {}
