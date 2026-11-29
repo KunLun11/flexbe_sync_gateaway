@@ -1,0 +1,18 @@
+[
+  {
+    "vendor_code": "SYNC-GATEWAY-TEST-001",
+    "name": "Sync Gateway Test 001",
+    "description": "Тестовый товар для проверки интеграции Flexbe Sync Gateway",
+    "price": "100.00",
+    "quantity": 1,
+    "category_name": "Значки"
+  },
+  {
+    "vendor_code": "SYNC-GATEWAY-TEST-002",
+    "name": "Sync Gateway Test 002",
+    "description": "Тестовый товар для проверки интеграции Flexbe Sync Gateway",
+    "price": "250.00",
+    "quantity": 3,
+    "category_name": "Нашивки"
+  }
+]

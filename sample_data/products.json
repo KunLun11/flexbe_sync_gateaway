@@ -1,0 +1,1218 @@
+[
+  {
+    "vendor_code": "SKU-0001",
+    "name": "Товар 1",
+    "description": "Описание товара 1 для демонстрации пайплайна",
+    "price": "420.05",
+    "quantity": 28,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0002",
+    "name": "Товар 2",
+    "description": "Описание товара 2 для демонстрации пайплайна",
+    "price": "17.39",
+    "quantity": 189,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0003",
+    "name": "Товар 3",
+    "description": "Описание товара 3 для демонстрации пайплайна",
+    "price": "181.24",
+    "quantity": 62,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0004",
+    "name": "Товар 4",
+    "description": "Описание товара 4 для демонстрации пайплайна",
+    "price": "147.28",
+    "quantity": 35,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0005",
+    "name": "Товар 5",
+    "description": "Описание товара 5 для демонстрации пайплайна",
+    "price": "483.65",
+    "quantity": 26,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0006",
+    "name": "Товар 6",
+    "description": "Описание товара 6 для демонстрации пайплайна",
+    "price": "444.48",
+    "quantity": 189,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0007",
+    "name": "Товар 7",
+    "description": "Описание товара 7 для демонстрации пайплайна",
+    "price": "358.41",
+    "quantity": 22,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0008",
+    "name": "Товар 8",
+    "description": "Описание товара 8 для демонстрации пайплайна",
+    "price": "387.98",
+    "quantity": 108,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0009",
+    "name": "Товар 9",
+    "description": "Описание товара 9 для демонстрации пайплайна",
+    "price": "21.82",
+    "quantity": 7,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0010",
+    "name": "Товар 10",
+    "description": "Описание товара 10 для демонстрации пайплайна",
+    "price": "62.40",
+    "quantity": 55,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0011",
+    "name": "Товар 11",
+    "description": "Описание товара 11 для демонстрации пайплайна",
+    "price": "153.47",
+    "quantity": 129,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0012",
+    "name": "Товар 12",
+    "description": "Описание товара 12 для демонстрации пайплайна",
+    "price": "395.53",
+    "quantity": 6,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0013",
+    "name": "Товар 13",
+    "description": "Описание товара 13 для демонстрации пайплайна",
+    "price": "368.81",
+    "quantity": 50,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0014",
+    "name": "Товар 14",
+    "description": "Описание товара 14 для демонстрации пайплайна",
+    "price": "470.25",
+    "quantity": 166,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0015",
+    "name": "Товар 15",
+    "description": "Описание товара 15 для демонстрации пайплайна",
+    "price": "460.62",
+    "quantity": 139,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0016",
+    "name": "Товар 16",
+    "description": "Описание товара 16 для демонстрации пайплайна",
+    "price": "275.93",
+    "quantity": 56,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0017",
+    "name": "Товар 17",
+    "description": "Описание товара 17 для демонстрации пайплайна",
+    "price": "295.39",
+    "quantity": 150,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0018",
+    "name": "Товар 18",
+    "description": "Описание товара 18 для демонстрации пайплайна",
+    "price": "183.31",
+    "quantity": 1,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0019",
+    "name": "Товар 19",
+    "description": "Описание товара 19 для демонстрации пайплайна",
+    "price": "498.29",
+    "quantity": 40,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0020",
+    "name": "Товар 20",
+    "description": "Описание товара 20 для демонстрации пайплайна",
+    "price": "458.53",
+    "quantity": 108,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0021",
+    "name": "Товар 21",
+    "description": "Описание товара 21 для демонстрации пайплайна",
+    "price": "223.98",
+    "quantity": 71,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0022",
+    "name": "Товар 22",
+    "description": "Описание товара 22 для демонстрации пайплайна",
+    "price": "102.89",
+    "quantity": 55,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0023",
+    "name": "Товар 23",
+    "description": "Описание товара 23 для демонстрации пайплайна",
+    "price": "221.59",
+    "quantity": 26,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0024",
+    "name": "Товар 24",
+    "description": "Описание товара 24 для демонстрации пайплайна",
+    "price": "61.78",
+    "quantity": 97,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0025",
+    "name": "Товар 25",
+    "description": "Описание товара 25 для демонстрации пайплайна",
+    "price": "64.38",
+    "quantity": 91,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0026",
+    "name": "Товар 26",
+    "description": "Описание товара 26 для демонстрации пайплайна",
+    "price": "226.41",
+    "quantity": 154,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0027",
+    "name": "Товар 27",
+    "description": "Описание товара 27 для демонстрации пайплайна",
+    "price": "174.35",
+    "quantity": 11,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0028",
+    "name": "Товар 28",
+    "description": "Описание товара 28 для демонстрации пайплайна",
+    "price": "479.23",
+    "quantity": 117,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0029",
+    "name": "Товар 29",
+    "description": "Описание товара 29 для демонстрации пайплайна",
+    "price": "352.42",
+    "quantity": 31,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0030",
+    "name": "Товар 30",
+    "description": "Описание товара 30 для демонстрации пайплайна",
+    "price": "249.07",
+    "quantity": 20,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0031",
+    "name": "Товар 31",
+    "description": "Описание товара 31 для демонстрации пайплайна",
+    "price": "362.78",
+    "quantity": 75,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0032",
+    "name": "Товар 32",
+    "description": "Описание товара 32 для демонстрации пайплайна",
+    "price": "412.98",
+    "quantity": 158,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0033",
+    "name": "Товар 33",
+    "description": "Описание товара 33 для демонстрации пайплайна",
+    "price": "238.00",
+    "quantity": 147,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0034",
+    "name": "Товар 34",
+    "description": "Описание товара 34 для демонстрации пайплайна",
+    "price": "127.01",
+    "quantity": 180,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0035",
+    "name": "Товар 35",
+    "description": "Описание товара 35 для демонстрации пайплайна",
+    "price": "46.58",
+    "quantity": 11,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0036",
+    "name": "Товар 36",
+    "description": "Описание товара 36 для демонстрации пайплайна",
+    "price": "434.36",
+    "quantity": 58,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0037",
+    "name": "Товар 37",
+    "description": "Описание товара 37 для демонстрации пайплайна",
+    "price": "190.65",
+    "quantity": 20,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0038",
+    "name": "Товар 38",
+    "description": "Описание товара 38 для демонстрации пайплайна",
+    "price": "153.56",
+    "quantity": 25,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0039",
+    "name": "Товар 39",
+    "description": "Описание товара 39 для демонстрации пайплайна",
+    "price": "250.11",
+    "quantity": 71,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0040",
+    "name": "Товар 40",
+    "description": "Описание товара 40 для демонстрации пайплайна",
+    "price": "298.14",
+    "quantity": 162,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0041",
+    "name": "Товар 41",
+    "description": "Описание товара 41 для демонстрации пайплайна",
+    "price": "240.09",
+    "quantity": 41,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0042",
+    "name": "Товар 42",
+    "description": "Описание товара 42 для демонстрации пайплайна",
+    "price": "243.60",
+    "quantity": 90,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0043",
+    "name": "Товар 43",
+    "description": "Описание товара 43 для демонстрации пайплайна",
+    "price": "138.30",
+    "quantity": 171,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0044",
+    "name": "Товар 44",
+    "description": "Описание товара 44 для демонстрации пайплайна",
+    "price": "175.96",
+    "quantity": 179,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0045",
+    "name": "Товар 45",
+    "description": "Описание товара 45 для демонстрации пайплайна",
+    "price": "448.96",
+    "quantity": 165,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0046",
+    "name": "Товар 46",
+    "description": "Описание товара 46 для демонстрации пайплайна",
+    "price": "47.79",
+    "quantity": 155,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0047",
+    "name": "Товар 47",
+    "description": "Описание товара 47 для демонстрации пайплайна",
+    "price": "417.13",
+    "quantity": 43,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0048",
+    "name": "Товар 48",
+    "description": "Описание товара 48 для демонстрации пайплайна",
+    "price": "351.05",
+    "quantity": 186,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0049",
+    "name": "Товар 49",
+    "description": "Описание товара 49 для демонстрации пайплайна",
+    "price": "161.43",
+    "quantity": 41,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0050",
+    "name": "Товар 50",
+    "description": "Описание товара 50 для демонстрации пайплайна",
+    "price": "303.94",
+    "quantity": 97,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0051",
+    "name": "Товар 51",
+    "description": "Описание товара 51 для демонстрации пайплайна",
+    "price": "177.91",
+    "quantity": 163,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0052",
+    "name": "Товар 52",
+    "description": "Описание товара 52 для демонстрации пайплайна",
+    "price": "451.99",
+    "quantity": 142,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0053",
+    "name": "Товар 53",
+    "description": "Описание товара 53 для демонстрации пайплайна",
+    "price": "144.92",
+    "quantity": 175,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0054",
+    "name": "Товар 54",
+    "description": "Описание товара 54 для демонстрации пайплайна",
+    "price": "213.52",
+    "quantity": 196,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0055",
+    "name": "Товар 55",
+    "description": "Описание товара 55 для демонстрации пайплайна",
+    "price": "37.65",
+    "quantity": 58,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0056",
+    "name": "Товар 56",
+    "description": "Описание товара 56 для демонстрации пайплайна",
+    "price": "22.03",
+    "quantity": 80,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0057",
+    "name": "Товар 57",
+    "description": "Описание товара 57 для демонстрации пайплайна",
+    "price": "263.90",
+    "quantity": 68,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0058",
+    "name": "Товар 58",
+    "description": "Описание товара 58 для демонстрации пайплайна",
+    "price": "44.37",
+    "quantity": 54,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0059",
+    "name": "Товар 59",
+    "description": "Описание товара 59 для демонстрации пайплайна",
+    "price": "372.70",
+    "quantity": 183,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0060",
+    "name": "Товар 60",
+    "description": "Описание товара 60 для демонстрации пайплайна",
+    "price": "207.22",
+    "quantity": 54,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0061",
+    "name": "Товар 61",
+    "description": "Описание товара 61 для демонстрации пайплайна",
+    "price": "430.54",
+    "quantity": 127,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0062",
+    "name": "Товар 62",
+    "description": "Описание товара 62 для демонстрации пайплайна",
+    "price": "260.28",
+    "quantity": 164,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0063",
+    "name": "Товар 63",
+    "description": "Описание товара 63 для демонстрации пайплайна",
+    "price": "301.71",
+    "quantity": 36,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0064",
+    "name": "Товар 64",
+    "description": "Описание товара 64 для демонстрации пайплайна",
+    "price": "174.59",
+    "quantity": 35,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0065",
+    "name": "Товар 65",
+    "description": "Описание товара 65 для демонстрации пайплайна",
+    "price": "162.62",
+    "quantity": 190,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0066",
+    "name": "Товар 66",
+    "description": "Описание товара 66 для демонстрации пайплайна",
+    "price": "368.89",
+    "quantity": 137,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0067",
+    "name": "Товар 67",
+    "description": "Описание товара 67 для демонстрации пайплайна",
+    "price": "173.19",
+    "quantity": 191,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0068",
+    "name": "Товар 68",
+    "description": "Описание товара 68 для демонстрации пайплайна",
+    "price": "384.11",
+    "quantity": 109,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0069",
+    "name": "Товар 69",
+    "description": "Описание товара 69 для демонстрации пайплайна",
+    "price": "383.42",
+    "quantity": 102,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0070",
+    "name": "Товар 70",
+    "description": "Описание товара 70 для демонстрации пайплайна",
+    "price": "238.23",
+    "quantity": 56,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0071",
+    "name": "Товар 71",
+    "description": "Описание товара 71 для демонстрации пайплайна",
+    "price": "91.65",
+    "quantity": 130,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0072",
+    "name": "Товар 72",
+    "description": "Описание товара 72 для демонстрации пайплайна",
+    "price": "324.43",
+    "quantity": 23,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0073",
+    "name": "Товар 73",
+    "description": "Описание товара 73 для демонстрации пайплайна",
+    "price": "496.30",
+    "quantity": 12,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0074",
+    "name": "Товар 74",
+    "description": "Описание товара 74 для демонстрации пайплайна",
+    "price": "72.85",
+    "quantity": 39,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0075",
+    "name": "Товар 75",
+    "description": "Описание товара 75 для демонстрации пайплайна",
+    "price": "412.20",
+    "quantity": 40,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0076",
+    "name": "Товар 76",
+    "description": "Описание товара 76 для демонстрации пайплайна",
+    "price": "446.96",
+    "quantity": 108,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0077",
+    "name": "Товар 77",
+    "description": "Описание товара 77 для демонстрации пайплайна",
+    "price": "391.86",
+    "quantity": 16,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0078",
+    "name": "Товар 78",
+    "description": "Описание товара 78 для демонстрации пайплайна",
+    "price": "253.16",
+    "quantity": 97,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0079",
+    "name": "Товар 79",
+    "description": "Описание товара 79 для демонстрации пайплайна",
+    "price": "391.52",
+    "quantity": 119,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0080",
+    "name": "Товар 80",
+    "description": "Описание товара 80 для демонстрации пайплайна",
+    "price": "347.76",
+    "quantity": 64,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0081",
+    "name": "Товар 81",
+    "description": "Описание товара 81 для демонстрации пайплайна",
+    "price": "363.56",
+    "quantity": 2,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0082",
+    "name": "Товар 82",
+    "description": "Описание товара 82 для демонстрации пайплайна",
+    "price": "446.83",
+    "quantity": 184,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0083",
+    "name": "Товар 83",
+    "description": "Описание товара 83 для демонстрации пайплайна",
+    "price": "76.07",
+    "quantity": 174,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0084",
+    "name": "Товар 84",
+    "description": "Описание товара 84 для демонстрации пайплайна",
+    "price": "352.90",
+    "quantity": 192,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0085",
+    "name": "Товар 85",
+    "description": "Описание товара 85 для демонстрации пайплайна",
+    "price": "175.86",
+    "quantity": 196,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0086",
+    "name": "Товар 86",
+    "description": "Описание товара 86 для демонстрации пайплайна",
+    "price": "421.06",
+    "quantity": 87,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0087",
+    "name": "Товар 87",
+    "description": "Описание товара 87 для демонстрации пайплайна",
+    "price": "74.10",
+    "quantity": 75,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0088",
+    "name": "Товар 88",
+    "description": "Описание товара 88 для демонстрации пайплайна",
+    "price": "285.92",
+    "quantity": 40,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0089",
+    "name": "Товар 89",
+    "description": "Описание товара 89 для демонстрации пайплайна",
+    "price": "298.35",
+    "quantity": 0,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0090",
+    "name": "Товар 90",
+    "description": "Описание товара 90 для демонстрации пайплайна",
+    "price": "474.23",
+    "quantity": 184,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0091",
+    "name": "Товар 91",
+    "description": "Описание товара 91 для демонстрации пайплайна",
+    "price": "173.61",
+    "quantity": 128,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0092",
+    "name": "Товар 92",
+    "description": "Описание товара 92 для демонстрации пайплайна",
+    "price": "118.08",
+    "quantity": 129,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0093",
+    "name": "Товар 93",
+    "description": "Описание товара 93 для демонстрации пайплайна",
+    "price": "70.73",
+    "quantity": 160,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0094",
+    "name": "Товар 94",
+    "description": "Описание товара 94 для демонстрации пайплайна",
+    "price": "196.58",
+    "quantity": 163,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0095",
+    "name": "Товар 95",
+    "description": "Описание товара 95 для демонстрации пайплайна",
+    "price": "333.70",
+    "quantity": 155,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0096",
+    "name": "Товар 96",
+    "description": "Описание товара 96 для демонстрации пайплайна",
+    "price": "131.35",
+    "quantity": 39,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0097",
+    "name": "Товар 97",
+    "description": "Описание товара 97 для демонстрации пайплайна",
+    "price": "246.04",
+    "quantity": 195,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0098",
+    "name": "Товар 98",
+    "description": "Описание товара 98 для демонстрации пайплайна",
+    "price": "106.87",
+    "quantity": 138,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0099",
+    "name": "Товар 99",
+    "description": "Описание товара 99 для демонстрации пайплайна",
+    "price": "348.57",
+    "quantity": 0,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0100",
+    "name": "Товар 100",
+    "description": "Описание товара 100 для демонстрации пайплайна",
+    "price": "393.52",
+    "quantity": 82,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0101",
+    "name": "Товар 101",
+    "description": "Описание товара 101 для демонстрации пайплайна",
+    "price": "321.21",
+    "quantity": 4,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0102",
+    "name": "Товар 102",
+    "description": "Описание товара 102 для демонстрации пайплайна",
+    "price": "74.31",
+    "quantity": 92,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0103",
+    "name": "Товар 103",
+    "description": "Описание товара 103 для демонстрации пайплайна",
+    "price": "202.53",
+    "quantity": 61,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0104",
+    "name": "Товар 104",
+    "description": "Описание товара 104 для демонстрации пайплайна",
+    "price": "38.96",
+    "quantity": 61,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0105",
+    "name": "Товар 105",
+    "description": "Описание товара 105 для демонстрации пайплайна",
+    "price": "372.82",
+    "quantity": 20,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0106",
+    "name": "Товар 106",
+    "description": "Описание товара 106 для демонстрации пайплайна",
+    "price": "57.13",
+    "quantity": 187,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0107",
+    "name": "Товар 107",
+    "description": "Описание товара 107 для демонстрации пайплайна",
+    "price": "319.49",
+    "quantity": 17,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0108",
+    "name": "Товар 108",
+    "description": "Описание товара 108 для демонстрации пайплайна",
+    "price": "499.46",
+    "quantity": 136,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0109",
+    "name": "Товар 109",
+    "description": "Описание товара 109 для демонстрации пайплайна",
+    "price": "83.41",
+    "quantity": 32,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0110",
+    "name": "Товар 110",
+    "description": "Описание товара 110 для демонстрации пайплайна",
+    "price": "433.37",
+    "quantity": 121,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0111",
+    "name": "Товар 111",
+    "description": "Описание товара 111 для демонстрации пайплайна",
+    "price": "361.31",
+    "quantity": 42,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0112",
+    "name": "Товар 112",
+    "description": "Описание товара 112 для демонстрации пайплайна",
+    "price": "174.70",
+    "quantity": 135,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0113",
+    "name": "Товар 113",
+    "description": "Описание товара 113 для демонстрации пайплайна",
+    "price": "398.53",
+    "quantity": 108,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0114",
+    "name": "Товар 114",
+    "description": "Описание товара 114 для демонстрации пайплайна",
+    "price": "139.80",
+    "quantity": 138,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0115",
+    "name": "Товар 115",
+    "description": "Описание товара 115 для демонстрации пайплайна",
+    "price": "495.97",
+    "quantity": 186,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0116",
+    "name": "Товар 116",
+    "description": "Описание товара 116 для демонстрации пайплайна",
+    "price": "453.11",
+    "quantity": 51,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0117",
+    "name": "Товар 117",
+    "description": "Описание товара 117 для демонстрации пайплайна",
+    "price": "468.23",
+    "quantity": 79,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0118",
+    "name": "Товар 118",
+    "description": "Описание товара 118 для демонстрации пайплайна",
+    "price": "262.48",
+    "quantity": 171,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0119",
+    "name": "Товар 119",
+    "description": "Описание товара 119 для демонстрации пайплайна",
+    "price": "426.90",
+    "quantity": 95,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0120",
+    "name": "Товар 120",
+    "description": "Описание товара 120 для демонстрации пайплайна",
+    "price": "288.11",
+    "quantity": 132,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0121",
+    "name": "Товар 121",
+    "description": "Описание товара 121 для демонстрации пайплайна",
+    "price": "296.88",
+    "quantity": 30,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0122",
+    "name": "Товар 122",
+    "description": "Описание товара 122 для демонстрации пайплайна",
+    "price": "163.46",
+    "quantity": 57,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0123",
+    "name": "Товар 123",
+    "description": "Описание товара 123 для демонстрации пайплайна",
+    "price": "42.96",
+    "quantity": 86,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0124",
+    "name": "Товар 124",
+    "description": "Описание товара 124 для демонстрации пайплайна",
+    "price": "14.78",
+    "quantity": 150,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0125",
+    "name": "Товар 125",
+    "description": "Описание товара 125 для демонстрации пайплайна",
+    "price": "364.01",
+    "quantity": 58,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0126",
+    "name": "Товар 126",
+    "description": "Описание товара 126 для демонстрации пайплайна",
+    "price": "386.64",
+    "quantity": 56,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0127",
+    "name": "Товар 127",
+    "description": "Описание товара 127 для демонстрации пайплайна",
+    "price": "5.71",
+    "quantity": 18,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0128",
+    "name": "Товар 128",
+    "description": "Описание товара 128 для демонстрации пайплайна",
+    "price": "464.89",
+    "quantity": 161,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0129",
+    "name": "Товар 129",
+    "description": "Описание товара 129 для демонстрации пайплайна",
+    "price": "39.58",
+    "quantity": 58,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0130",
+    "name": "Товар 130",
+    "description": "Описание товара 130 для демонстрации пайплайна",
+    "price": "45.17",
+    "quantity": 8,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0131",
+    "name": "Товар 131",
+    "description": "Описание товара 131 для демонстрации пайплайна",
+    "price": "217.54",
+    "quantity": 18,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0132",
+    "name": "Товар 132",
+    "description": "Описание товара 132 для демонстрации пайплайна",
+    "price": "337.95",
+    "quantity": 60,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0133",
+    "name": "Товар 133",
+    "description": "Описание товара 133 для демонстрации пайплайна",
+    "price": "183.50",
+    "quantity": 171,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0134",
+    "name": "Товар 134",
+    "description": "Описание товара 134 для демонстрации пайплайна",
+    "price": "319.12",
+    "quantity": 54,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0135",
+    "name": "Товар 135",
+    "description": "Описание товара 135 для демонстрации пайплайна",
+    "price": "354.39",
+    "quantity": 33,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0136",
+    "name": "Товар 136",
+    "description": "Описание товара 136 для демонстрации пайплайна",
+    "price": "475.05",
+    "quantity": 146,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0137",
+    "name": "Товар 137",
+    "description": "Описание товара 137 для демонстрации пайплайна",
+    "price": "378.62",
+    "quantity": 121,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0138",
+    "name": "Товар 138",
+    "description": "Описание товара 138 для демонстрации пайплайна",
+    "price": "160.25",
+    "quantity": 121,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0139",
+    "name": "Товар 139",
+    "description": "Описание товара 139 для демонстрации пайплайна",
+    "price": "267.77",
+    "quantity": 48,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0140",
+    "name": "Товар 140",
+    "description": "Описание товара 140 для демонстрации пайплайна",
+    "price": "62.81",
+    "quantity": 24,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0141",
+    "name": "Товар 141",
+    "description": "Описание товара 141 для демонстрации пайплайна",
+    "price": "432.87",
+    "quantity": 110,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0142",
+    "name": "Товар 142",
+    "description": "Описание товара 142 для демонстрации пайплайна",
+    "price": "233.19",
+    "quantity": 108,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0143",
+    "name": "Товар 143",
+    "description": "Описание товара 143 для демонстрации пайплайна",
+    "price": "270.41",
+    "quantity": 119,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0144",
+    "name": "Товар 144",
+    "description": "Описание товара 144 для демонстрации пайплайна",
+    "price": "478.80",
+    "quantity": 13,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0145",
+    "name": "Товар 145",
+    "description": "Описание товара 145 для демонстрации пайплайна",
+    "price": "442.29",
+    "quantity": 167,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0146",
+    "name": "Товар 146",
+    "description": "Описание товара 146 для демонстрации пайплайна",
+    "price": "424.48",
+    "quantity": 25,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "SKU-0147",
+    "name": "Товар 147",
+    "description": "Описание товара 147 для демонстрации пайплайна",
+    "price": "40.72",
+    "quantity": 103,
+    "category_name": "Электроника"
+  },
+  {
+    "vendor_code": "SKU-0148",
+    "name": "Товар 148",
+    "description": "Описание товара 148 для демонстрации пайплайна",
+    "price": "478.24",
+    "quantity": 86,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0149",
+    "name": "Товар 149",
+    "description": "Описание товара 149 для демонстрации пайплайна",
+    "price": "72.61",
+    "quantity": 63,
+    "category_name": "Обувь"
+  },
+  {
+    "vendor_code": "SKU-0150",
+    "name": "Товар 150",
+    "description": "Описание товара 150 для демонстрации пайплайна",
+    "price": "126.56",
+    "quantity": 48,
+    "category_name": "Аксессуары"
+  },
+  {
+    "vendor_code": "",
+    "name": "Строка без артикула",
+    "description": "Будет отклонена: vendor_code обязателен",
+    "price": "999.00",
+    "quantity": 1,
+    "category_name": "Одежда"
+  },
+  {
+    "vendor_code": "SKU-0001",
+    "name": "Дубликат артикула",
+    "description": "Будет отклонена: duplicate vendor_code",
+    "price": "999.00",
+    "quantity": 1,
+    "category_name": "Одежда"
+  }
+]
