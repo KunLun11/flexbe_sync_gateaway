@@ -1,7 +1,7 @@
 [project]
-name = "flexbe-sync-gateaway"
+name = "flexbe-sync-gateway"
 version = "0.1.0"
-description = "Add your description here"
+description = "Async product feed sync gateway for Flexbe Ecommerce API"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
@@ -13,8 +13,58 @@ members = ["shared", "services/admin", "services/parser", "services/orchestrator
 shared = { workspace = true }
 
 [dependency-groups]
-dev = ["pytest", "pytest-asyncio", "pytest-cov", "ruff", "mypy", "respx", "testcontainers[postgres,kafka]", "httpx"]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "pytest-django",
+    "ruff",
+    "mypy",
+    "respx",
+    "testcontainers[postgres,kafka]",
+    "httpx",
+]
 
 [tool.pytest.ini_options]
+asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
+DJANGO_SETTINGS_MODULE = "config.test_settings"
+pythonpath = [
+    ".",
+    "shared/src",
+    "services/admin",
+    "services/parser/src",
+    "services/orchestrator/src",
+    "services/audit/src",
+]
+testpaths = [
+    "shared/tests",
+    "services/admin/tests",
+    "services/parser/tests",
+    "services/orchestrator/tests",
+    "services/audit/tests",
+]
+markers = ["integration: requires Docker (PostgreSQL/Kafka)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "BLE", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/migrations/*.py" = ["E501"]
+"**/alembic/versions/*.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.13"
+mypy_path = ["shared/src"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+
+[[tool.mypy.overrides]]
+module = ["aiokafka", "aiokafka.*"]
+ignore_missing_imports = true
 
