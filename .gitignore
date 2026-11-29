@@ -36,3 +36,5 @@ data/
 uploads/
 pg_data/
 docker-compose.override.yml
+staticfiles/
+services/admin/staticfiles/

@@ -1,0 +1,14 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+data
+uploads
+pg_data
+*.log
+.env
+docker-compose.override.yml
+sample_data/*.xlsx
