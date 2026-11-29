@@ -538,8 +538,10 @@ JVM: `KAFKA_HEAP_OPTS="-Xmx512m -Xms256m"`.
 ### 8.1. Клиент
 
 `FlexbeClient` (async, `httpx.AsyncClient`):
-- `base_url`: `https://api.flexbe.ru` (или `.com`).
+- `base_url`: `https://api.flexbe.com`.
 - Заголовок `x-api-key: <FLEXBE_API_KEY>`.
+- Ecommerce-пути: `GET /sites/{site_id}/ecommerce/categories`,
+  `POST /sites/{site_id}/ecommerce/products/batch`.
 - Таймаут: `httpx.Timeout(connect=5, read=30, write=10, pool=5)`.
 - `Semaphore(3)` — не более 3 параллельных запросов.
 - Методы: `upsert_batch(site_id, items)`, `list_categories(site_id)`, `get_site(site_id)`.
@@ -739,7 +741,7 @@ MEDIA_ROOT=/data/uploads
 MAX_UPLOAD_SIZE_MB=50
 
 # --- Flexbe ---
-FLEXBE_API_BASE_URL=https://api.flexbe.ru
+FLEXBE_API_BASE_URL=https://api.flexbe.com
 FLEXBE_API_KEY=...
 FLEXBE_DEFAULT_SITE_ID=12345
 FLEXBE_CONCURRENCY=3
