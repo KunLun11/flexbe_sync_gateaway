@@ -176,7 +176,7 @@ def test_new_event_reports_invalid_payload() -> None:
 def test_envelope_is_frozen() -> None:
     event = make_file_uploaded()
     with pytest.raises(ValidationError):
-        event.site_id = 1  # type: ignore[misc]
+        event.site_id = 1
 
 
 def test_naive_occurred_at_is_treated_as_utc() -> None:
@@ -192,9 +192,7 @@ def test_occurred_at_serialized_as_iso_utc_with_ms() -> None:
     )
     payload = json.loads(event.to_json())
     assert payload["occurred_at"] == "2026-11-28T12:00:00.500Z"
-    assert re.fullmatch(
-        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z", payload["occurred_at"]
-    )
+    assert re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z", payload["occurred_at"])
 
 
 # --- Ключ партиционирования ------------------------------------------------

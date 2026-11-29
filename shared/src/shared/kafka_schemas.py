@@ -51,7 +51,7 @@ from shared.logging import get_logger
 
 log = get_logger(__name__)
 
-# Топики 
+# Топики
 
 TOPIC_FILE_UPLOADED: Final = "file.uploaded"
 TOPIC_BATCH_PARSED: Final = "batch.parsed"
@@ -119,20 +119,13 @@ class EventEnvelope(BaseModel):
         Точность согласована с :meth:`_serialize_occurred_at`, поэтому
         ``parse_event(topic, event.to_json()) == event`` для любого события.
         """
-        if value.tzinfo is None:
-            value = value.replace(tzinfo=dt.UTC)
-        else:
-            value = value.astimezone(dt.UTC)
+        value = value.replace(tzinfo=dt.UTC) if value.tzinfo is None else value.astimezone(dt.UTC)
         return value.replace(microsecond=value.microsecond // 1000 * 1000)
 
     @field_serializer("occurred_at", when_used="json")
     def _serialize_occurred_at(self, value: dt.datetime) -> str:
         """ISO 8601 в UTC с миллисекундами: ``2026-11-28T12:00:00.000Z``."""
-        return (
-            value.astimezone(dt.UTC)
-            .isoformat(timespec="milliseconds")
-            .replace("+00:00", "Z")
-        )
+        return value.astimezone(dt.UTC).isoformat(timespec="milliseconds").replace("+00:00", "Z")
 
     @property
     def kafka_key(self) -> str | None:
@@ -153,7 +146,7 @@ class EventEnvelope(BaseModel):
         return self.model_dump(mode="json")
 
 
-# События 
+# События
 
 
 class FileUploaded(EventEnvelope):
@@ -234,9 +227,7 @@ def event_type_for_topic(topic: str) -> str:
     base = topic.removesuffix(DLQ_SUFFIX)
     if base not in EVENT_MODELS:
         known = ", ".join(sorted(EVENT_MODELS))
-        raise EventSchemaError(
-            f"Неизвестный топик {topic!r}; ожидается один из: {known}"
-        )
+        raise EventSchemaError(f"Неизвестный топик {topic!r}; ожидается один из: {known}")
     return base
 
 
@@ -260,22 +251,16 @@ def new_event(
     elif isinstance(event, type) and issubclass(event, EventEnvelope):
         event_type = _event_type_of(event)
     else:  # pragma: no cover - защита от неверного типа аргумента
-        raise EventSchemaError(
-            f"Ожидалось имя события или модель, получено {type(event).__name__}"
-        )
+        raise EventSchemaError(f"Ожидалось имя события или модель, получено {type(event).__name__}")
 
     model = EVENT_MODELS.get(event_type)
     if model is None:
         known = ", ".join(sorted(EVENT_MODELS))
-        raise EventSchemaError(
-            f"Неизвестный event_type {event_type!r}; ожидается: {known}"
-        )
+        raise EventSchemaError(f"Неизвестный event_type {event_type!r}; ожидается: {known}")
 
     explicit = payload.pop("event_type", event_type)
     if explicit != event_type:
-        raise EventSchemaError(
-            f"event_type={explicit!r} противоречит выбранному {event_type!r}"
-        )
+        raise EventSchemaError(f"event_type={explicit!r} противоречит выбранному {event_type!r}")
 
     payload["event_id"] = uuid4()
     payload["occurred_at"] = utc_now()
@@ -284,9 +269,7 @@ def new_event(
     try:
         return model(**payload)
     except ValidationError as exc:
-        raise EventSchemaError(
-            f"Событие {event_type!r} не соответствует схеме: {exc}"
-        ) from exc
+        raise EventSchemaError(f"Событие {event_type!r} не соответствует схеме: {exc}") from exc
 
 
 def parse_event(topic: str, raw: bytes | str | dict[str, Any]) -> EventEnvelope:
@@ -365,9 +348,7 @@ def _event_type_of(model: type[EventEnvelope]) -> str:
     field = model.model_fields.get("event_type")
     default = None if field is None else field.default
     if not isinstance(default, str):
-        raise EventSchemaError(
-            f"Модель {model.__name__} не задаёт event_type по умолчанию"
-        )
+        raise EventSchemaError(f"Модель {model.__name__} не задаёт event_type по умолчанию")
     return default
 
 

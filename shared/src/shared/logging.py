@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 import sys
 from typing import Any
 
@@ -42,6 +43,9 @@ _service_name: str | None = None
 # Собственный handler, чтобы при повторной настройке не плодить дубликаты
 # и не затирать чужие handlers (например, handler тестового caplog).
 _owned_handler: logging.Handler | None = None
+
+# На случай токена в query-параметре: httpx логирует полный URL.
+_TOKEN_RE = re.compile(r"(token=)[^&\s\"]+", re.IGNORECASE)
 
 
 def _add_required_fields(
@@ -60,6 +64,18 @@ def _add_required_fields(
     return event_dict
 
 
+def _redact_secrets(
+    logger: WrappedLogger,
+    method_name: str,
+    event_dict: EventDict,
+) -> EventDict:
+    """Скрывает значения токенов в URL, попадающих в логи httpx/aiokafka."""
+    event = event_dict.get("event")
+    if isinstance(event, str):
+        event_dict["event"] = _TOKEN_RE.sub(r"\1***", event)
+    return event_dict
+
+
 def _resolve_level(level: str | int | None) -> int:
     """Превращает ``"INFO"`` / ``20`` / ``None`` в число для logging."""
     if level is None:
@@ -71,9 +87,7 @@ def _resolve_level(level: str | int | None) -> int:
     levels = logging.getLevelNamesMapping()
     if name not in levels:
         allowed = ", ".join(sorted(levels))
-        raise ValueError(
-            f"Неизвестный уровень логирования {level!r}; допустимо: {allowed}"
-        )
+        raise ValueError(f"Неизвестный уровень логирования {level!r}; допустимо: {allowed}")
     return levels[name]
 
 
@@ -93,6 +107,7 @@ def configure_logging(service: str, level: str | int | None = None) -> None:
     shared_processors: list[Any] = [
         structlog.contextvars.merge_contextvars,
         _add_required_fields,
+        _redact_secrets,
         structlog.stdlib.add_log_level,
         structlog.stdlib.add_logger_name,
         structlog.processors.TimeStamper(fmt="iso", utc=True, key="timestamp"),
@@ -131,8 +146,6 @@ def configure_logging(service: str, level: str | int | None = None) -> None:
     _owned_handler = handler
 
 
-def get_logger(
-    name: str | None = None, **initial_values: Any
-) -> structlog.stdlib.BoundLogger:
+def get_logger(name: str | None = None, **initial_values: Any) -> structlog.stdlib.BoundLogger:
     """Возвращает structlog-логгер; ``configure_logging`` должен быть вызван раньше."""
-    return structlog.get_logger(name, **initial_values)  # type: ignore[no-any-return]
+    return structlog.get_logger(name, **initial_values)
