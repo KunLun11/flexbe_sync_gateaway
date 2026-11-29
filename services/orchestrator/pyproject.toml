@@ -1,0 +1,17 @@
+[project]
+name = "orchestrator"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "aiokafka>=0.15.0",
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "shared",
+    "tenacity>=9.2.1",
+]
+
+[tool.uv.sources]
+shared = { workspace = true }

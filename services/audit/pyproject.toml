@@ -1,0 +1,14 @@
+[project]
+name = "audit"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "aiokafka>=0.15.0",
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "psycopg[binary]>=3.3.9",
+    "shared",
+]
+
+[tool.uv.sources]
+shared = { workspace = true }

@@ -1,0 +1,20 @@
+[project]
+name = "flexbe-sync-gateaway"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv.workspace]
+members = ["shared", "services/admin", "services/parser", "services/orchestrator", "services/audit"]
+
+[tool.uv.sources]
+shared = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "pytest-cov", "ruff", "mypy", "respx", "testcontainers[postgres,kafka]", "httpx"]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+
